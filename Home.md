@@ -5,9 +5,9 @@ Este grupo somos el equipo encargado del desarrollo de esta Wiki en el marco del
 🚀 Integrantes de este grupo: 
 
 * 👨‍💻 Rubén Quintano Herrero
+* 👨‍💻 Andrés Carballo Pardal
 * 👨‍💻 Mikel Lasa Ariesteguieta
 * 👨‍💻 Rubén Peña Pérez
-* 👨‍💻 Andrés Carballo Pardal
 
 📌 Sobre esta Wiki
 

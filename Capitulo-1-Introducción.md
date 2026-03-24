@@ -1,5 +1,20 @@
 # Resumen de contenidos
 
+La gestión ágil aparece como una alternativa a la gestión tradicional o predictiva, que se basa en planificar todo desde el principio (tiempos, costes y funcionalidades). Este modelo funciona bien en entornos estables, pero en sectores donde todo cambia rápido, como el software, se queda corto.
+
+Por eso surge la agilidad, que se centra en adaptarse a los cambios y en entregar resultados poco a poco. En lugar de hacer todo el proyecto de una vez, se va construyendo de forma progresiva, permitiendo mejorar y ajustar según sea necesario.
+
+En este enfoque es más importante:
+
+trabajar en equipo y comunicarse bien
+tener un producto que funcione cuanto antes
+colaborar con el cliente durante el proceso
+adaptarse a los cambios en vez de seguir un plan rígido
+
+Todo esto se recoge en el Manifiesto Ágil, que da más valor a las personas, la colaboración y la flexibilidad.
+
+Además, metodologías como Scrum siguen estas ideas, organizando el trabajo en equipos que avanzan poco a poco y mejoran continuamente.
+
 # Glosario de términos
 
 ## 1. Agilidad

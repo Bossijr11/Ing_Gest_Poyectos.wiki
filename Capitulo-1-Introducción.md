@@ -55,7 +55,7 @@ Además, metodologías como Scrum siguen estas ideas, organizando el trabajo en 
 
 ## 10. Conocimiento tácito
 
->     Conocimiento basado en la experiencia y habilidades de las personas.
+    Conocimiento basado en la experiencia y habilidades de las personas.
 
 ## 11. Conocimiento explícito
 

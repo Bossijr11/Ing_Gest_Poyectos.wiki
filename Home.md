@@ -7,7 +7,7 @@ Este grupo somos el equipo encargado del desarrollo de esta Wiki en el marco del
 * 👨‍💻 Rubén Quintano Herrero
 * 👨‍💻 Mikel Lasa Ariesteguieta
 * 👨‍💻 Rubén Peña Pérez
-* 👨‍💻 Ándres Carballo Pardal
+* 👨‍💻 Andrés Carballo Pardal
 
 📌 Sobre esta Wiki
 

@@ -19,39 +19,39 @@ Además, metodologías como Scrum siguen estas ideas, organizando el trabajo en 
 
 ## 1. Agilidad
 
-   Enfoque de gestión que prioriza la adaptación al cambio y la entrega continua de valor.
+    Enfoque de gestión que prioriza la adaptación al cambio y la entrega continua de valor.
 
 ## 2. Gestión predictiva
 
-   Modelo tradicional basado en planificación detallada, control de costes y plazos.
+    Modelo tradicional basado en planificación detallada, control de costes y plazos.
 
 ## 3. Manifiesto Ágil
 
-   Documento que define los valores fundamentales de la agilidad, priorizando personas, colaboración y cambio.
+    Documento que define los valores fundamentales de la agilidad, priorizando personas, colaboración y cambio.
 
 ## 4. Scrum
 
-   Marco ágil basado en iteraciones, equipos autogestionados y entregas incrementales.
+    Marco ágil basado en iteraciones, equipos autogestionados y entregas incrementales.
 
 ## 5. Desarrollo incremental
    
-   Construcción del producto por partes funcionales (incrementos).
+    Construcción del producto por partes funcionales (incrementos).
 
 ## 6. Iteración (Sprint)
    
-   Periodo de tiempo fijo en el que se desarrolla un incremento del producto.
+    Periodo de tiempo fijo en el que se desarrolla un incremento del producto.
 
 ## 7. Timeboxing
 
-   Técnica que limita el tiempo de una actividad para mantener el ritmo de trabajo.
+    Técnica que limita el tiempo de una actividad para mantener el ritmo de trabajo.
 
 ## 8. Ingeniería secuencial
 
-   Modelo de trabajo en fases consecutivas (tipo cascada).
+    Modelo de trabajo en fases consecutivas (tipo cascada).
 
 ## 9. Gestión evolutiva
 
-   Modelo que entrega valor de forma progresiva y adaptable.
+    Modelo que entrega valor de forma progresiva y adaptable.
 
 ## 10. Conocimiento tácito
 

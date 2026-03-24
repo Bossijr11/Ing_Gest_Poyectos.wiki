@@ -1,13 +1,14 @@
-Home
-👥 Equipo de trabajo
+# Home
 
-Somos el equipo encargado del desarrollo de esta Wiki en el marco del Grado en Ingeniería de la Salud de la Universidad de Burgos.
+Este grupo somos el equipo encargado del desarrollo de esta Wiki en el marco del Grado en Ingeniería de la Salud de la Universidad de Burgos.
 
-🚀 Integrantes
+🚀 Integrantes de este grupo: 
+
 * 👨‍💻 Rubén Quintano Herrero
 * 👨‍💻 Mikel Lasa Ariesteguieta
 * 👨‍💻 Rubén Peña Pérez
 * 👨‍💻 Ándres Carballo Pardal
+
 📌 Sobre esta Wiki
 
 Esta Wiki ha sido creada de forma colaborativa con el objetivo de:

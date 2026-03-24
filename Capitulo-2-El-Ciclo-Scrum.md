@@ -1,5 +1,19 @@
 # Resumen de contenidos
 
+Scrum es una forma de trabajar en proyectos de manera ágil, dividiendo el trabajo en ciclos cortos llamados sprints, que suelen durar unas pocas semanas. En cada sprint se entrega una parte del producto que ya funciona.
+
+El equipo está formado por tres roles: el Product Owner, que decide qué se hace; los desarrolladores, que hacen el trabajo; y el Scrum Master, que ayuda a que todo funcione bien.
+
+Para organizarse se usan varias cosas: una lista con todo lo que se quiere hacer (pila del producto), otra con lo que se va a hacer en el sprint (pila del sprint) y el resultado final de cada ciclo (incremento).
+
+Durante el sprint hay varias reuniones importantes: una para planificar, otra diaria para ver cómo va todo, una para revisar lo que se ha hecho y otra para mejorar la forma de trabajar.
+
+La idea principal de Scrum es ir construyendo el producto poco a poco, pudiendo hacer cambios sobre la marcha. Además, el equipo trabaja de forma colaborativa y se organiza por sí mismo, sin depender de un jefe que controle todo.
+
+También se diferencia entre las personas que están directamente trabajando en el proyecto (comprometidos) y otras que participan de forma más indirecta (implicados).
+
+En general, Scrum busca ser flexible, adaptarse a los cambios y entregar resultados útiles lo antes posible.
+
 # Glosario de términos
 
 ## 1. Scrum

@@ -42,9 +42,9 @@
 
     Conocimiento basado en la experiencia y habilidades de las personas.
 
-11.Conocimiento explícito
+11. Conocimiento explícito
 
-   Conocimiento documentado y estructurado.
+    Conocimiento documentado y estructurado.
 
 12. Producto mínimo viable (MVP)
 

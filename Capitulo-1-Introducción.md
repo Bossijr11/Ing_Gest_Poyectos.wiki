@@ -6,10 +6,10 @@ Por eso surge la agilidad, que se centra en adaptarse a los cambios y en entrega
 
 En este enfoque es más importante:
 
-trabajar en equipo y comunicarse bien
-tener un producto que funcione cuanto antes
-colaborar con el cliente durante el proceso
-adaptarse a los cambios en vez de seguir un plan rígido
+* trabajar en equipo y comunicarse bien
+* tener un producto que funcione cuanto antes
+* colaborar con el cliente durante el proceso
+* adaptarse a los cambios en vez de seguir un plan rígido
 
 Todo esto se recoge en el Manifiesto Ágil, que da más valor a las personas, la colaboración y la flexibilidad.
 

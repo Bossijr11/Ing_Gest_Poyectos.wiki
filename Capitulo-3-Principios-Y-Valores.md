@@ -1,5 +1,13 @@
 # Resumen de contenidos
 
+Scrum no funciona solo aplicando prácticas y herramientas, sino que depende de principios y valores bien interiorizados. Sin esta base, las prácticas pierden efectividad y no garantizan buenos resultados.
+
+Los principios ágiles incluyen la entrega continua de valor, la mejora continua, el desarrollo iterativo, un ritmo sostenible, la excelencia, la transparencia y la importancia de las personas sobre los procesos. Por otro lado, los valores organizativos como la confianza, la claridad, la valoración del talento y un propósito común son clave para que la agilidad funcione.
+
+Las personas son el eje central: el Product Owner gestiona el valor del producto, los desarrolladores crean los incrementos y el Scrum Master facilita el proceso. Los artefactos y eventos ayudan a aplicar estos principios en la práctica.
+
+En definitiva, Scrum requiere adaptación y flexibilidad; no es un conjunto rígido de reglas, sino una forma de trabajo basada en principios, valores y cultura organizativa.
+
 # Glosario de términos
 
 ## 1. Principios Scrum

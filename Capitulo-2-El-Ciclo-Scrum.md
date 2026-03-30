@@ -70,6 +70,26 @@ En general, Scrum busca ser flexible, adaptarse a los cambios y entregar resulta
 
 # Diagrama conceptual
 
+                    [Product Backlog]
+                             ↓
+                    [Sprint Planning]
+                             ↓
+                    [Sprint Backlog]
+                             ↓
+                         [Sprint]
+                 ┌──────────┼──────────┐
+            [Daily]      [Trabajo]    [Equipo]
+                             ↓
+                        [Incremento]
+                             ↓
+                     [Sprint Review]
+                             ↓
+                [Sprint Retrospective]
+                             ↓
+                    (Mejora continua)
+                             ↓
+                    [Siguiente Sprint]
+
 # Preguntas de comprensión
 
 # Enlaces de interés

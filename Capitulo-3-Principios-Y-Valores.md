@@ -64,6 +64,21 @@ En definitiva, Scrum requiere adaptación y flexibilidad; no es un conjunto ríg
 
 # Diagrama conceptual
 
+                          [SCRUM]
+                             ↓
+          ┌────────────────────┬─────────────────┐
+       [Principios]         [Valores]       [Personas]
+         ↓                    ↓                 ↓
+     - Entrega continua   - Confianza    - Product Owner
+     - Iteración          - Claridad     - Developers
+     - Mejora continua    - Propósito    - Scrum Master
+     - Calidad            - Talento
+     - Transparencia
+             ↓                 ↓                 ↓
+                   [Trabajo en equipo]
+                             ↓
+                    [Producto de valor]
+
 # Preguntas de comprensión
 
 # Enlaces de interés

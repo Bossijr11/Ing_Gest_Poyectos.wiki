@@ -65,7 +65,25 @@ Además, metodologías como Scrum siguen estas ideas, organizando el trabajo en 
 
     Primera versión del producto con lo esencial para aportar valor.
 
-# Diagrama conceptual
+# Diagrama conceptual - Ágil vs Tradicional
+
+           [Gestión de Proyectos]
+                    ↓
+        ┌───────────┴───────────┐
+ [Modelo Tradicional]     [Modelo Ágil]
+        ↓                        ↓
+Planificación total        Desarrollo iterativo
+(Tiempo, coste, alcance)   (por fases)
+        ↓                        ↓
+Entornos estables         Entornos cambiantes
+        ↓                        ↓
+Rigidez                   Flexibilidad
+        ↓                        ↓
+Entrega final única       Entregas continuas
+                                  ↓
+                        [Manifiesto Ágil]
+                                  ↓
+      Personas + Colaboración + Adaptación
 
 # Preguntas de comprensión
 

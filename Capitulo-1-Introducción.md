@@ -74,7 +74,7 @@ Además, metodologías como Scrum siguen estas ideas, organizando el trabajo en 
       [Modelo Tradicional]           [Modelo Ágil]
                ↓                               ↓
      Planificación total           Desarrollo iterativo
-   (tiempo, coste, alcance)            (por fases)
+     (tiempo, coste, alcance)           (por fases)
                ↓                               ↓
        Entornos estables             Entornos cambiantes
                ↓                               ↓

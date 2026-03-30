@@ -67,6 +67,7 @@ Además, metodologías como Scrum siguen estas ideas, organizando el trabajo en 
 
 # Diagrama conceptual - Ágil vs Tradicional
 
+
            [Gestión de Proyectos]
                     ↓
         ┌───────────┴───────────┐

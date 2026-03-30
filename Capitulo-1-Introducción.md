@@ -86,6 +86,7 @@ Entrega final única       Entregas continuas
                                   ↓
       Personas + Colaboración + Adaptación
 
+
 # Preguntas de comprensión
 
 # Enlaces de interés

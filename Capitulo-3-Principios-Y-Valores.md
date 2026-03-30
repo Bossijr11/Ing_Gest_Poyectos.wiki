@@ -75,9 +75,9 @@ En definitiva, Scrum requiere adaptación y flexibilidad; no es un conjunto ríg
      - Calidad            - Talento
      - Transparencia
              ↓                 ↓                 ↓
-                   [Trabajo en equipo]
-                             ↓
-                    [Producto de valor]
+                      [Trabajo en equipo]
+                               ↓
+                      [Producto de valor]
 
 # Preguntas de comprensión
 

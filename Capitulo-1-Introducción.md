@@ -87,7 +87,11 @@ Además, metodologías como Scrum siguen estas ideas, organizando el trabajo en 
                    Personas + Colaboración + Adaptación
 
 # Revisiones
+    Una de las características que más llama la atención al conocer Scrum es que el trabajo no se revisa solo al final del proyecto, sino de forma              continua. En lugar de esperar a tener todo terminado para comprobar si está bien, el progreso se revisa al finalizar cada sprint. Esto permite detectar errores antes y mejorar el producto poco a poco.
 
+Las revisiones ayudan a comprobar si el proyecto avanza en la dirección correcta y permiten adaptarse a cambios sin tener que rehacer todo el trabajo. Esto resulta especialmente útil en proyectos de software, donde los requisitos pueden cambiar con el tiempo.
+
+Dentro de Scrum existen principalmente dos tipos de revisiones:
 
 
 # Preguntas de comprensión

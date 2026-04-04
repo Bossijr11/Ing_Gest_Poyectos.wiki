@@ -90,6 +90,36 @@ En general, Scrum busca ser flexible, adaptarse a los cambios y entregar resulta
                              ↓
                     [Siguiente Sprint]
 
+# Revisiones en Scrum
+
+> En Scrum, las revisiones no se realizan únicamente al final del proyecto, sino que forman parte de todo el proceso de desarrollo. A lo largo de cada sprint se revisa el progreso del trabajo para comprobar que el producto se está construyendo correctamente y que se están cumpliendo los objetivos establecidos.
+>
+> Este sistema permite detectar problemas con antelación y realizar ajustes cuando sea necesario. De esta manera, el proyecto puede adaptarse a los cambios sin necesidad de rehacer grandes partes del trabajo.
+
+## Revisión continua durante el Sprint
+
+> Durante el sprint se realiza un seguimiento constante del trabajo mediante reuniones breves que permiten comprobar el estado de las tareas. Estas revisiones ayudan al equipo a coordinarse mejor y a identificar posibles dificultades.
+>
+> El Scrum diario (Daily Scrum) permite revisar el progreso de forma rápida, comprobar qué se ha hecho, qué se va a hacer a continuación y detectar impedimentos que puedan afectar al desarrollo del sprint.
+
+## Revisión del resultado del Sprint
+
+> Al finalizar el sprint se realiza una revisión del incremento del producto. En esta revisión se comprueba si el trabajo completado cumple los requisitos definidos y si el resultado aporta valor.
+>
+> Esta parte de las revisiones permite recoger feedback y detectar posibles cambios que puedan mejorar el producto en los siguientes sprints.
+
+## Revisión de la forma de trabajar
+
+> Scrum también incluye una revisión centrada en la forma en que el equipo ha trabajado durante el sprint. En esta revisión se analizan aspectos como la organización de tareas, la comunicación y la colaboración entre los miembros del equipo.
+>
+> El objetivo es identificar posibles mejoras que permitan trabajar de forma más eficiente en los siguientes sprints.
+
+## Importancia de las revisiones en Scrum
+
+> El sistema de revisiones permite mantener un control continuo del proyecto y facilita la adaptación a los cambios. Gracias a estas revisiones, el equipo puede mejorar tanto el producto como el proceso de trabajo.
+>
+> Este enfoque favorece una mejora continua y permite detectar problemas antes de que tengan un impacto mayor en el proyecto.
+
 # Preguntas de comprensión
 
 # Enlaces de interés

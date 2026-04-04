@@ -86,7 +86,7 @@ Además, metodologías como Scrum siguen estas ideas, organizando el trabajo en 
                                                ↓
                    Personas + Colaboración + Adaptación
 
-#Revisiones
+# Revisiones
 
 
 

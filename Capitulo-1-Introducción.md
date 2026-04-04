@@ -86,12 +86,31 @@ Además, metodologías como Scrum siguen estas ideas, organizando el trabajo en 
                                                ↓
                    Personas + Colaboración + Adaptación
 
-# Revisiones
-    Una de las características que más llama la atención al conocer Scrum es que el trabajo no se revisa solo al final del proyecto, sino de forma              continua. En lugar de esperar a tener todo terminado para comprobar si está bien, el progreso se revisa al finalizar cada sprint. Esto permite detectar errores antes y mejorar el producto poco a poco.
+# Revisiones en Scrum
 
-Las revisiones ayudan a comprobar si el proyecto avanza en la dirección correcta y permiten adaptarse a cambios sin tener que rehacer todo el trabajo. Esto resulta especialmente útil en proyectos de software, donde los requisitos pueden cambiar con el tiempo.
+> Una de las características que más llama la atención al conocer Scrum es que el trabajo no se revisa solo al final del proyecto, sino de forma continua. En lugar de esperar a tener todo terminado para comprobar si está bien, el progreso se revisa al finalizar cada sprint. Esto permite detectar errores antes y mejorar el producto poco a poco.
+>
+> Las revisiones ayudan a comprobar si el proyecto avanza en la dirección correcta y permiten adaptarse a cambios sin tener que rehacer todo el trabajo. Esto resulta especialmente útil en proyectos de software, donde los requisitos pueden cambiar con el tiempo.
+>
+> Dentro de Scrum existen principalmente dos tipos de revisiones:
 
-Dentro de Scrum existen principalmente dos tipos de revisiones:
+## Sprint Review
+
+> La Sprint Review se realiza al final de cada sprint. En esta reunión el equipo presenta el trabajo realizado y se comprueba si se han cumplido los objetivos planteados al inicio del sprint. También pueden participar otras personas interesadas en el proyecto, que pueden aportar sugerencias o proponer mejoras.
+>
+> Esta revisión no solo sirve para comprobar si el producto funciona, sino también para ver si realmente aporta valor. El feedback obtenido permite ajustar el backlog y mejorar el producto en los siguientes sprints.
+
+## Sprint Retrospective
+
+> La Sprint Retrospective es una reunión en la que el equipo analiza cómo ha trabajado durante el sprint. En este caso no se revisa el producto, sino la forma de trabajar.
+>
+> Se comentan aspectos que han funcionado bien y otros que podrían mejorarse, como la organización de tareas, la comunicación o la gestión del tiempo. El objetivo es aprender de cada sprint para trabajar de forma más eficiente en el siguiente.
+
+## Importancia de las revisiones
+
+> Las revisiones son una parte fundamental de Scrum porque permiten mejorar continuamente tanto el producto como el proceso de trabajo. Gracias a ellas, es más fácil detectar problemas a tiempo y adaptarse a posibles cambios en los requisitos.
+>
+> Este enfoque hace que el desarrollo sea más flexible y permite comprobar de manera progresiva que el proyecto cumple los objetivos establecidos.
 
 
 # Preguntas de comprensión

@@ -1,4 +1,4 @@
-# Home
+# SCRUM MASTER
 
 Este grupo somos el equipo encargado del desarrollo de esta Wiki en el marco del Grado en Ingeniería de la Salud de la Universidad de Burgos.
 
